@@ -1,0 +1,157 @@
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f5f5f5;
+  color:#111;
+}
+
+.header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#fff;
+  padding:15px 40px;
+  box-shadow:0 5px 25px rgba(0,0,0,0.08);
+  z-index:1000;
+}
+
+.logo-wrapper{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo-wrapper img{
+  height:50px;
+}
+
+.hero{
+  padding-top:100px;
+}
+
+.hero-container{
+  display:flex;
+  gap:25px;
+  padding:0 40px;
+}
+
+.hero-slider{
+  flex:7;
+  position:relative;
+  border-radius:15px;
+  overflow:hidden;
+}
+
+.slide{
+  position:absolute;
+  inset:0;
+  background-size:cover;
+  background-position:center;
+  opacity:0;
+  transition:opacity 1s ease-in-out;
+}
+
+.slide.active{
+  opacity:1;
+}
+
+.hero-slider::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+}
+
+.slider-overlay{
+  position:absolute;
+  top:50%;
+  left:50px;
+  transform:translateY(-50%);
+  color:#fff;
+  z-index:2;
+  max-width:600px;
+}
+
+#hero-text{
+  font-size:36px;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.hero-form{
+  flex:3;
+  background:#fff;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.form-note{
+  margin-top:15px;
+  font-size:14px;
+  color:#555;
+}
+
+.cta-btn{
+  display:inline-block;
+  padding:12px 26px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.cta-btn.black{
+  background:#111;
+  color:#fff;
+}
+
+.cta-btn.black:hover{
+  background:#333;
+}
+
+.benefits{
+  padding:100px 60px;
+}
+
+.benefits h2{
+  text-align:center;
+  font-size:34px;
+  margin-bottom:50px;
+}
+
+.benefit-row{
+  padding:60px 0;
+}
+
+.grey{
+  background:#ececec;
+}
+
+.white{
+  background:#fff;
+}
+
+.benefit-content{
+  display:flex;
+  align-items:center;
+  gap:50px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.benefit-content.reverse{
+  flex-direction:row-reverse;
+}
+
+.benefit-content img{
+  width:400px;
+  border-radius:15px;
+}
+
+footer{
+  background:#111;
+  color:#fff;
+  text-align:center;
+  padding:50px 20px;
+}
